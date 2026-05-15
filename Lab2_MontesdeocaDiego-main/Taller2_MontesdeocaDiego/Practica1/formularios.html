@@ -19,12 +19,13 @@
         <a href="pages/multimedia/multimedia.html">Multimedia</a>
         <a href="pages/contacto/contacto.html">Contacto</a>
         <a href="formularios.html">Formularios</a>
+         <a href="sugerencias.html">Sugerencias</a>
     </nav>
 
     <main>
         <section>
             <h2>Búsqueda</h2>
-            <form action="#" method="get">
+            <form action="formularios.html" method="get">
                 <label for="consulta">Buscar:</label><br>
                 <input type="text" id="consulta" name="consulta" placeholder="Escribe un término de búsqueda" required>
                 <button type="submit">Buscar</button>
@@ -48,7 +49,7 @@
 
         <section>
             <h2>Intereses</h2>
-            <form action="#" method="post">
+            <form action="#" method="get">
                 <fieldset>
                     <legend>Elige tus intereses</legend>
                     <label><input type="checkbox" name="intereses[]" value="programacion"> Programación</label><br>
@@ -62,7 +63,7 @@
 
         <section>
             <h2>Fecha</h2>
-            <form action="#" method="post">
+            <form action="#" method="get">
                 <label for="fecha-evento">Fecha del evento:</label><br>
                 <input type="date" id="fecha-evento" name="fecha-evento" required>
                 <button type="submit">Enviar fecha</button>
@@ -71,7 +72,7 @@
 
         <section>
             <h2>Login simulado</h2>
-            <form action="#" method="post">
+            <form action="#" method="get">
                 <div>
                     <label for="email">Correo electrónico:</label><br>
                     <input type="email" id="email" name="email" placeholder="usuario@ejemplo.com" required>
