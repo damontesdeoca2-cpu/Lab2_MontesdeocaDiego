@@ -1,0 +1,126 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buscar - Diego Montesdeoca</title>
+    <link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+    <header>
+        <h1>Buscar e Ingreso</h1>
+        <p>Página con formularios que utilizan los métodos <code>GET</code> y <code>POST</code>.</p>
+    </header>
+
+    <nav>
+        <a href="../../index.html">Inicio</a>
+        <a href="../buscar/buscar.html">Buscar</a>
+        <a href="../horario/horario.html">Horario</a>
+        <a href="../multimedia/multimedia.html">Multimedia</a>
+        <a href="../contacto/contacto.html">Contacto</a>
+        <a href="../../formularios.html">Formularios</a>
+        <a href="../../sugerencias.html">Sugerencias</a>
+    </nav>
+
+    <main>
+        <section id="introduccion">
+            <h2>Formulario de búsqueda</h2>
+            <form action="buscar.html" method="get">
+                <label for="tema">Buscar término:</label>
+                <input type="text" id="tema" name="tema" placeholder="Ej. HTML, CSS, JavaScript" required>
+                <button type="submit">Buscar</button>
+                <button type="reset" style="background-color: #6c757d;">Limpiar</button>
+            </form>
+        </section>
+
+        <hr>
+
+        <section id="acceso">
+            <h2>Acceso de Usuario</h2>
+            <form action="#" method="get">
+                <div style="margin-bottom: 15px;">
+                    <label for="correo">Correo electrónico:</label><br>
+                    <input type="email" id="correo" name="correo" placeholder="usuario@ejemplo.com" required>
+                </div>
+
+                <div style="margin-bottom: 15px;">
+                    <label for="password">Contraseña (8 caracteres):</label><br>
+                    <input type="password" id="password" name="password" placeholder="Tu contraseña" required minlength="8" maxlength="8" style="width: 12ch;">
+                </div>
+
+                <button type="submit">Iniciar Sesión</button>
+            </form>
+        </section>
+
+        <hr>
+
+        <section id="seleccion-horario">
+            <h2>Agendar Asignatura</h2>
+            <form action="#" method="get">
+                <p>Escoge tu fecha y horario:</p>
+                <label for="fecha">Fecha:</label>
+                <input type="date" id="fecha" name="fecha" required>
+                <br><br>
+
+                <label for="asignatura">Asignatura:</label>
+                <select name="asignatura" id="asignatura" required>
+                    <option value="">Seleccione una asignatura</option>
+                    <option value="programacion">Programación</option>
+                    <option value="basedatos">Base de Datos</option>
+                    <option value="redes">Redes</option>
+                    <option value="sistemas">Sistemas Operativos</option>
+                </select>
+                <br><br>
+
+                <label for="hora">Hora (8:00 - 17:00):</label>
+                <input type="time" id="hora" name="hora" min="08:00" max="17:00" step="1800" required>
+                <button type="submit">Enviar Fecha y Materia</button>
+                <br><br>
+            </form>
+            <form action="#" method="get">
+                <fieldset style="border: 1px solid #ccc; padding: 15px; border-radius: 6px; margin-bottom: 15px;">
+                    <legend style="color: #264653; font-weight: bold;">Intereses</legend>
+                    <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px;">
+                        <label style="display: flex; justify-content: space-between; align-items: center;"><span>Programación</span><input type="checkbox" name="intereses" value="programacion"></label>
+                        <label style="display: flex; justify-content: space-between; align-items: center;"><span>Base de Datos</span><input type="checkbox" name="intereses" value="basedatos"></label>
+                        <label style="display: flex; justify-content: space-between; align-items: center;"><span>Redes</span><input type="checkbox" name="intereses" value="redes"></label>
+                        <label style="display: flex; justify-content: space-between; align-items: center;"><span>Sistemas Operativos</span><input type="checkbox" name="intereses" value="sistemas"></label>
+                        <label style="display: flex; justify-content: space-between; align-items: center;"><span>Desarrollo Web</span><input type="checkbox" name="intereses" value="webdev"></label>
+                        <label style="display: flex; justify-content: space-between; align-items: center;"><span>Desarrollo Móvil</span><input type="checkbox" name="intereses" value="movil"></label>
+                        <label style="display: flex; justify-content: space-between; align-items: center;"><span>Cloud Computing</span><input type="checkbox" name="intereses" value="cloud"></label>
+                        <label style="display: flex; justify-content: space-between; align-items: center;"><span>Ciberseguridad</span><input type="checkbox" name="intereses" value="seguridad"></label>
+                        <label style="display: flex; justify-content: space-between; align-items: center;"><span>IA/Machine Learning</span><input type="checkbox" name="intereses" value="ia"></label>
+                        <label style="display: flex; justify-content: space-between; align-items: center;"><span>DevOps</span><input type="checkbox" name="intereses" value="devops"></label>
+                    </div>
+                </fieldset>
+
+
+                <fieldset style="border: 1px solid #ccc; padding: 15px; border-radius: 6px; margin-bottom: 15px;">
+                    <legend style="color: #264653; font-weight: bold;">Frecuencia de actualizaciones</legend>
+                    <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; align-items: start;">
+                        <label style="display: flex; align-items: center; gap: 8px;"><input type="radio" name="frecuencia" value="diaria">Diariamente</label>
+                        <label style="display: flex; align-items: center; gap: 8px;"><input type="radio" name="frecuencia" value="semanal">Semanalmente</label>
+                        <label style="display: flex; align-items: center; gap: 8px;"><input type="radio" name="frecuencia" value="mensual">Mensualmente</label>
+                    </div>
+                </fieldset>
+
+                <button type="submit">Enviar Intereses</button>
+            </form>
+        </section>
+        <section>
+    <form>
+        <br>
+        <label for="codigo">Código (3 letras y 2 números, ej. ABC12)</label>
+        <input type="text" id="codigo" name="codigo"
+               pattern="[A-Za-z]{3}[0-9]{2}"
+               title="Tres letras seguidas de dos números">
+               <button type="submit">Enviar</button>
+    </form>
+</section>
+    </main>
+
+    <footer>
+        <p>Formulario GET y POST para el laboratorio de HTML.</p>
+    </footer>
+</body>
+</html>
